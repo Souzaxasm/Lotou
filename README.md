@@ -3,7 +3,7 @@
 
 Projeto Computacional · CEUB · Dérick Dixon Xavier Rodrigues, Arthur Souza Mendes, Arthur Moura Campos.
 
-Aplicativo desktop (Python + Tkinter) em que passageiros consultam e relatam a lotação de linhas de ônibus. A estimativa por linha (baixa, média ou alta) é calculada a partir dos relatos recentes, com validade de 30 minutos. Adaptado do projeto de Engenharia de Software (requisitos RF01–RF14).
+Aplicativo desktop (Python + Tkinter) em que passageiros consultam e relatam a lotação de linhas de ônibus. A estimativa por linha (baixa, média ou alta) é calculada a partir dos relatos recentes, com validade de 30 minutos. (requisitos RF01–RF14).
 
 ## Como executar
 Requer Python 3.10+ com Tkinter (já incluso no instalador do python.org para Windows/macOS; no Linux: `sudo apt install python3-tk`).
