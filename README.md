@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36191452/README.md)
+
 # 🚌 LOTOU - Sistema Colaborativo de Lotação de Ônibus
 
 Projeto prático desenvolvido para o **Projeto Computacional** no 2º semestre do curso de **Ciência da Computação** do CEUB.
